@@ -31,7 +31,7 @@ jobs:
       run: Remove-Item -path "Samples/${{matrix.config.name}}/cpp/GitHubActionsWorkflow.pfx"
 
     - name: Upload a Build Artifact
-      uses: actions/upload-artifact@v3.1.1
+      uses: actions/upload-artifact@v7
       with:
         name: "${{matrix.config.name}}"
         path: "Samples/${{matrix.config.name}}/cpp/x64/Release/"
