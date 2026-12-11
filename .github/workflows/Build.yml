@@ -6,11 +6,11 @@ on:
 jobs:
   Win64:
     name: ${{matrix.config.name}}
-    runs-on: windows-2019
+    runs-on: windows-2022
     strategy:
       matrix:
         config:
-        - {name: "SpatialSound"}
+        - {name: "Simple3DGameDX"}
 
     steps:
     - uses: actions/checkout@v3
